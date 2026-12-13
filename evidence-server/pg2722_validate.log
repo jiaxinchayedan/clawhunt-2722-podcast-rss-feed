@@ -1,0 +1,13 @@
+
+### STEP6 validate_feed ###
+date: 2026-12-13T14:08:26+08:00
+cmd: python scripts/validate_feed.py --out /root/clawhunt-delivery/2722/evidence-server/pg2722_feed_validation.md
+checks_total=85 checks_failed=0 report=/root/clawhunt-delivery/2722/evidence-server/pg2722_feed_validation.md
+validate_exit=0
+--- tail of report ---
+| 两次生成 XML 完全一致 | 通过 |  |
+| item 与数据库筛选一致（published + self_hosted） | 通过 | feed=['3f7c5e28-1111-4111-8111-000000000001', '7b1d4a90-2222-4222-8222-000000000002'] db=['3f7c5e28-1111-4111-8111-000000000001', '7b1d4a90-2222-4222-8222-000000000002'] |
+
+## 汇总
+
+checks_total=85 checks_failed=0

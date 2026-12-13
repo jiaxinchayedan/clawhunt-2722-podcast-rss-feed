@@ -1,0 +1,65 @@
+
+### STEP5 proof: app points at clawhunt-pg16 (55432) and clawhunt-redis (56379) ###
+date: 2026-12-13T14:08:25+08:00
+app config env (app/config.py: DATABASE_URL / CACHE_URL):
+DATABASE_URL=postgresql+psycopg://postgres:***@127.0.0.1:55432/clawhunt_2722
+CACHE_URL=redis://127.0.0.1:56379/0
+--- python -c 'from app.config import get_settings; print(get_settings())' ---
+database_url= postgresql+psycopg://postgres:***@127.0.0.1:55432/clawhunt_2722
+cache_url= redis://127.0.0.1:56379/0
+settings_exit=0
+--- cache backend class actually used ---
+RedisCache
+cache_backend_exit=0
+
+cmd: docker exec clawhunt-pg16 psql -U postgres -d clawhunt_2722 -c 'select version()'
+                                                       version                                                        
+----------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+pg_version_exit=0
+
+cmd: docker exec clawhunt-pg16 psql -U postgres -d clawhunt_2722 -c 'select count(*) from podcast_channel'
+ channels 
+----------
+        3
+(1 row)
+
+pg_channels_exit=0
+ episodes 
+----------
+        5
+(1 row)
+
+pg_episodes_exit=0
+ column_code  | is_aggregate 
+--------------+--------------
+ all          | t
+ founder-talk | f
+ member-story | f
+(3 rows)
+
+pg_rows_exit=0
+
+cmd: docker exec clawhunt-redis redis-cli -p 6379 dbsize
+2
+redis_dbsize_exit=0
+cmd: docker exec clawhunt-redis redis-cli -p 6379 info keyspace
+# Keyspace
+db0:keys=2,expires=2,avg_ttl=299945,subexpiry=0
+redis_keyspace_exit=0
+cmd: docker exec clawhunt-redis redis-cli -p 6379 keys 'podcast:feed:*'
+podcast:feed:founder-talk.xml
+podcast:feed:all.xml
+redis_keys_exit=0
+cmd: docker exec clawhunt-redis redis-cli -p 6379 info server | head
+# Server
+redis_version:7.4.10
+redis_git_sha1:00000000
+redis_git_dirty:0
+redis_build_id:4f50d14d879ee9db
+redis_mode:standalone
+os:Linux 6.8.0-106-generic x86_64
+arch_bits:64
+redis_info_exit=0

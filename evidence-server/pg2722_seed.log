@@ -1,0 +1,6 @@
+
+### STEP2 seed fixtures (fictional test data) ###
+date: 2026-12-13T14:08:24+08:00
+cmd: python scripts/seed_fixtures.py --reset
+seeded channels=3 episodes=5 reset=yes
+seed_exit=0

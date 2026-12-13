@@ -1,0 +1,10 @@
+
+### STEP4 xmllint --noout on curl-downloaded XML ###
+date: 2026-12-13T14:08:25+08:00
+xmllint: /usr/bin/xmllint: using libxml version 20914    compiled with: Threads Tree Output Push Reader Patterns Writer SAXv1 FTP HTTP DTDValid HTML Legacy C14N Catalog XPath XPointer XInclude Iconv ICU ISO8859X Unicode Regexps Automata Schemas Schematron Modules Debug Zlib Lzma  
+
+cmd: /usr/bin/xmllint --noout /root/clawhunt-delivery/2722/evidence-server/pg2722_feed_all.xml
+xmllint_exit_all=0
+
+cmd: /usr/bin/xmllint --noout /root/clawhunt-delivery/2722/evidence-server/pg2722_feed_founder-talk.xml
+xmllint_exit_founder-talk=0

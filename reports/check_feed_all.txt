@@ -1,0 +1,83 @@
+GET /podcast/feed/all.xml
+status=200
+content-type=application/rss+xml; charset=utf-8
+etag="999f2c79653bcaac1588b1828012304de0236c425bd0dad793e1872286d8a8bf"
+last-modified=Wed, 25 Nov 2026 09:00:00 GMT
+items(lxml)=3
+lines_with_<item>=3
+--- body ---
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>会员空间平台 · 全部节目（虚构示例）</title>
+    <link>https://podcast.example.invalid/columns</link>
+    <description>聚合频道：收录平台各栏目已发布且自托管的节目。数据均为虚构示例。</description>
+    <language>zh-cn</language>
+    <copyright>© 2026 示例会员空间（虚构）</copyright>
+    <atom:link href="https://podcast.example.invalid/podcast/feed/all.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>示例会员空间</itunes:author>
+    <itunes:owner>
+      <itunes:name>示例会员空间运营组</itunes:name>
+      <itunes:email>podcast-owner@example.invalid</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cdn.podcast-fixture.invalid/media/cover-all.png"/>
+    <itunes:category text="Business">
+      <itunes:category text="Entrepreneurship"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>会员故事 01：一次展会带来的三个客户</title>
+      <link>https://podcast.example.invalid/episodes/c41a90fe-5555-4555-8555-000000000005</link>
+      <description>合作披露：本期内容为虚构示例，未与任何真实机构合作。
+虚构示例节目：会员企业复盘一次展会的资源转化路径。
+章节时间点：
+00:00:00 开场
+00:10:10 现场对接</description>
+      <guid isPermaLink="false">c41a90fe-5555-4555-8555-000000000005</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://cdn.podcast-fixture.invalid/audio/member-story-001.mp3" length="288000" type="audio/mpeg"/>
+      <itunes:duration>00:28:30</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://cdn.podcast-fixture.invalid/media/cover-member-story.png"/>
+    </item>
+    <item>
+      <title>第 2 期：把会员网络变成生意网络</title>
+      <link>https://podcast.example.invalid/episodes/7b1d4a90-2222-4222-8222-000000000002</link>
+      <description>合作披露：本期内容为虚构示例，未与任何真实机构合作。
+虚构示例节目：讨论会员之间如何形成稳定的资源流转。
+章节时间点：
+00:00:00 开场
+00:07:00 第一笔转介绍</description>
+      <guid isPermaLink="false">7b1d4a90-2222-4222-8222-000000000002</guid>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://cdn.podcast-fixture.invalid/audio/founder-talk-002.mp3" length="301056" type="audio/mpeg"/>
+      <itunes:duration>00:34:00</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://cdn.podcast-fixture.invalid/media/cover-founder-talk.png"/>
+    </item>
+    <item>
+      <title>第 1 期：从场地运营到产业连接</title>
+      <link>https://podcast.example.invalid/episodes/3f7c5e28-1111-4111-8111-000000000001</link>
+      <description>合作披露：本期内容为虚构示例，未与任何真实机构合作。
+虚构示例节目：一位会员企业创始人讲述业务转型的起点。
+章节时间点：
+00:00:00 开场
+00:03:05 转型的第一个决定
+00:15:40 资源对接的落地</description>
+      <guid isPermaLink="false">3f7c5e28-1111-4111-8111-000000000001</guid>
+      <pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://cdn.podcast-fixture.invalid/audio/founder-talk-001.mp3" length="262144" type="audio/mpeg"/>
+      <itunes:duration>00:31:15</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://cdn.podcast-fixture.invalid/media/cover-founder-talk.png"/>
+    </item>
+  </channel>
+</rss>
+

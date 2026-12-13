@@ -1,0 +1,22 @@
+
+### STEP1 alembic upgrade head ###
+date: 2026-12-13T14:08:23+08:00
+cmd: alembic upgrade head
+DATABASE_URL=postgresql+psycopg://postgres:***@127.0.0.1:55432/clawhunt_2722
+alembic_exit=0
+--- alembic current ---
+0007_podcast_feed (head)
+alembic_current_exit=0
+
+### STEP1b docker exec clawhunt-pg16 psql -U postgres -d clawhunt_2722 -c '\dt' ###
+date: 2026-12-13T14:08:24+08:00
+cmd: docker exec clawhunt-pg16 psql -U postgres -d clawhunt_2722 -c '\dt'
+              List of relations
+ Schema |      Name       | Type  |  Owner   
+--------+-----------------+-------+----------
+ public | alembic_version | table | postgres
+ public | podcast_channel | table | postgres
+ public | podcast_episode | table | postgres
+(3 rows)
+
+psql_dt_exit=0

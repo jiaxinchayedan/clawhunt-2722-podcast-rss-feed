@@ -1,0 +1,11 @@
+GET /podcast/feed/all.xml
+1) first           status=200 etag="999f2c79653bcaac1588b1828012304de0236c425bd0dad793e1872286d8a8bf"
+2) If-None-Match   status=304 (期望 304)
+3) If-Modified-Since status=304 (期望 304)
+4) unpublish 3f7c5e28-1111-4111-8111-000000000001 status=200
+5) 旧 ETag 再取     status=200 (期望 200) etag="d6da90e9afb5e1c013324a3d0844184b2ac62f8dc8c99615ad3bf365e780b494"
+   下架后 guid 列表=['c41a90fe-5555-4555-8555-000000000005', '7b1d4a90-2222-4222-8222-000000000002']
+   目标 guid 仍在 Feed 中=False (期望 False)
+GET /podcast/feed/founder-talk.xml 下架后 status=200 items=1 (期望 1)
+   founder-talk guid 列表=['7b1d4a90-2222-4222-8222-000000000002']
+   目标 guid 仍在 founder-talk 中=False (期望 False)

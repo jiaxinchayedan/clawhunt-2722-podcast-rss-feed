@@ -1,0 +1,46 @@
+{
+  "mode": "stub",
+  "note": "虚构数据：FEED_HEAD_MODE=stub 时用本表代替真实 HEAD 请求；切 live 才需要客户提供 CDN 只读地址。",
+  "responses": {
+    "https://cdn.podcast-fixture.invalid/audio/founder-talk-001.mp3": {
+      "status": 200,
+      "content_length": 262144,
+      "content_type": "audio/mpeg"
+    },
+    "https://cdn.podcast-fixture.invalid/audio/founder-talk-002.mp3": {
+      "status": 200,
+      "content_length": 301056,
+      "content_type": "audio/mpeg"
+    },
+    "https://cdn.podcast-fixture.invalid/audio/founder-talk-003.mp3": {
+      "status": 200,
+      "content_length": 254000,
+      "content_type": "audio/mpeg"
+    },
+    "https://cdn.podcast-fixture.invalid/audio/founder-talk-004.mp3": {
+      "status": 200,
+      "content_length": 270000,
+      "content_type": "audio/mpeg"
+    },
+    "https://cdn.podcast-fixture.invalid/audio/member-story-001.mp3": {
+      "status": 200,
+      "content_length": 288000,
+      "content_type": "audio/mpeg"
+    },
+    "https://cdn.podcast-fixture.invalid/media/cover-all.png": {
+      "status": 200,
+      "content_length": null,
+      "content_type": "image/png"
+    },
+    "https://cdn.podcast-fixture.invalid/media/cover-founder-talk.png": {
+      "status": 200,
+      "content_length": null,
+      "content_type": "image/png"
+    },
+    "https://cdn.podcast-fixture.invalid/media/cover-member-story.png": {
+      "status": 200,
+      "content_length": null,
+      "content_type": "image/png"
+    }
+  }
+}
