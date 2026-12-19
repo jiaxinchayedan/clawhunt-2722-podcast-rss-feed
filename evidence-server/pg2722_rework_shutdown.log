@@ -1,0 +1,32 @@
+
+=== pg2722_rework_shutdown.log @ 2026-12-19T20:29:21+08:00 ===
+### stop uvicorn by recorded PID ###
+date: 2026-12-19T20:29:21+08:00
+kill_exit=0
+still_alive=no
+port_8113_after=none
+--- uvicorn log tail ---
+INFO:     Started server process [4048214]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8113 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58544 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58548 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58562 - "GET /podcast/feed/all.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44156 - "GET /podcast/feed/founder-talk.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44168 - "GET /podcast/feed/all.xml HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:44174 - "POST /_stub/episodes/3f7c5e28-1111-4111-8111-000000000001/unpublish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44180 - "GET /podcast/feed/all.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44192 - "GET /podcast/feed/founder-talk.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44200 - "GET /podcast/feed/all.xml HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:44210 - "GET /podcast/feed/founder-talk.xml HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:44220 - "GET /podcast/feed/all.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44224 - "GET /podcast/feed/all.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44238 - "GET /podcast/feed/founder-talk.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44244 - "GET /podcast/feed/all.xml HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44260 - "GET /podcast/feed/founder-talk.xml HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4048214]
+### DONE ###

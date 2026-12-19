@@ -1,0 +1,25 @@
+
+=== pg2722_rework_alembic.log @ 2026-12-19T20:29:17+08:00 ===
+### empty database -> alembic upgrade head ###
+date: 2026-12-19T20:29:17+08:00
+cmd: psql -U postgres -d clawhunt_2722 -c 'DROP TABLE IF EXISTS podcast_episode, podcast_channel, alembic_version CASCADE;'
+DROP TABLE
+drop_exit=0
+--- tables after drop (expect none) ---
+Did not find any relations.
+psql_dt_exit=0
+cmd: /root/clawhunt-delivery/venv/bin/python -m alembic upgrade head
+alembic_exit=0
+cmd: /root/clawhunt-delivery/venv/bin/python -m alembic current
+0007_podcast_feed (head)
+alembic_current_exit=0
+--- tables after upgrade ---
+              List of relations
+ Schema |      Name       | Type  |  Owner   
+--------+-----------------+-------+----------
+ public | alembic_version | table | postgres
+ public | podcast_channel | table | postgres
+ public | podcast_episode | table | postgres
+(3 rows)
+
+psql_dt_exit=0

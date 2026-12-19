@@ -1,0 +1,14 @@
+
+=== pg2722_rework_uvicorn_start.log @ 2026-12-19T20:29:18+08:00 ===
+### start real uvicorn (HTTP) ###
+date: 2026-12-19T20:29:18+08:00
+cmd: /root/clawhunt-delivery/venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8113
+uvicorn_pid=4048214
+--- GET /healthz ---
+HTTP/1.1 200 OK
+date: Sat, 19 Dec 2026 12:29:19 GMT
+server: uvicorn
+content-length: 15
+content-type: application/json
+
+{"status":"ok"}healthz_exit=0

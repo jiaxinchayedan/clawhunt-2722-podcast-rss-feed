@@ -1,0 +1,54 @@
+
+=== pg2722_rework_last_modified_pg16.log @ 2026-12-19T20:29:21+08:00 ===
+### Last-Modified (HTTP) vs PostgreSQL 16 timestamptz ###
+date: 2026-12-19T20:29:21+08:00
+ column_name  |        data_type         
+--------------+--------------------------
+ created_at   | timestamp with time zone
+ deleted_at   | timestamp with time zone
+ published_at | timestamp with time zone
+ updated_at   | timestamp with time zone
+(4 rows)
+
+ column_name |        data_type         
+-------------+--------------------------
+ created_at  | timestamp with time zone
+ deleted_at  | timestamp with time zone
+ updated_at  | timestamp with time zone
+(3 rows)
+
+    max_episode_updated_at     
+-------------------------------
+ 2026-12-19 12:29:20.136781+00
+(1 row)
+
+  max_founder_talk_updated_at  
+-------------------------------
+ 2026-12-19 12:29:20.136781+00
+(1 row)
+
+ column_code  |       updated_at       
+--------------+------------------------
+ all          | 2026-10-01 02:00:00+00
+ founder-talk | 2026-10-01 02:00:00+00
+ member-story | 2026-10-01 02:00:00+00
+(3 rows)
+
+                  id                  |   status    |          updated_at           
+--------------------------------------+-------------+-------------------------------
+ 3f7c5e28-1111-4111-8111-000000000001 | unpublished | 2026-12-19 12:29:20.136781+00
+ c41a90fe-5555-4555-8555-000000000005 | published   | 2026-11-25 01:00:00+00
+ 9a5e3c77-4444-4444-8444-000000000004 | published   | 2026-11-22 01:00:00+00
+ d0c2f8b1-3333-4333-8333-000000000003 | draft       | 2026-11-20 01:00:00+00
+ 7b1d4a90-2222-4222-8222-000000000002 | published   | 2026-11-10 01:00:00+00
+(5 rows)
+
+HTTP last-modified all.xml before unpublish = Wed, 25 Nov 2026 01:00:00 GMT
+HTTP last-modified all.xml after unpublish  = Sat, 19 Dec 2026 12:29:20 GMT
+HTTP last-modified founder-talk.xml before  = Sun, 22 Nov 2026 01:00:00 GMT
+HTTP last-modified founder-talk.xml after   = Sat, 19 Dec 2026 12:29:20 GMT
+db max(updated_at) raw = 2026-12-19 12:29:20.136781+00
+db max(updated_at) rendered as HTTP-date = Sat, 19 Dec 2026 12:29:20 GMT
+all.xml last-modified == db max(updated_at): yes
+db founder-talk max(updated_at) raw = 2026-12-19 12:29:20.136781+00 rendered = Sat, 19 Dec 2026 12:29:20 GMT
+founder-talk.xml last-modified == db max(updated_at): yes

@@ -1,0 +1,134 @@
+# md5 parity - order 2722 rework
+generated: 2026-12-19T20:31:08+08:00
+baseline : https://github.com/jiaxinchayedan/clawhunt-2722-podcast-rss-feed @ 7de8da785616cf941b38811dcc4754764d2f328a (the commit the buyer verified)
+           cloned with -c core.autocrlf=false -c core.eol=lf so working-tree bytes == committed blob bytes
+local    : deliveries/2026-12-13-p2722-podcast-rss-feed/repo
+
+## 1. repo/ files vs baseline commit (md5)
+status IDENTICAL  = byte-identical
+status CRLF_ONLY = same content, local copy has CRLF line endings while the committed blob has LF
+status DIFFERENT = content differs (none expected)
+IDENTICAL  .gitignore                                            baseline=aa4dcf800b8559a53f6bd892167f4745  local=aa4dcf800b8559a53f6bd892167f4745
+IDENTICAL  Makefile                                              baseline=9e6e371f1d7a735f822f401ae40bf5a7  local=9e6e371f1d7a735f822f401ae40bf5a7
+IDENTICAL  README.md                                             baseline=17a330cf52763891ab28f740be21629e  local=17a330cf52763891ab28f740be21629e
+IDENTICAL  alembic.ini                                           baseline=00e43bfbedba219fe3c6a87f737bac55  local=00e43bfbedba219fe3c6a87f737bac55
+IDENTICAL  alembic/env.py                                        baseline=2f2802cd5fef538321afee8b60d9b47a  local=2f2802cd5fef538321afee8b60d9b47a
+IDENTICAL  alembic/script.py.mako                                baseline=aa039905d5379209c86154c411728c4f  local=aa039905d5379209c86154c411728c4f
+IDENTICAL  alembic/versions/0007_podcast_feed.py                 baseline=513851d0072c240b0e9038db956a4419  local=513851d0072c240b0e9038db956a4419
+IDENTICAL  app/__init__.py                                       baseline=6e0bb0b350087ed302dca4500316ab28  local=6e0bb0b350087ed302dca4500316ab28
+IDENTICAL  app/cache.py                                          baseline=c7cbdf4f02c9acf46dad19ebd3a49c76  local=c7cbdf4f02c9acf46dad19ebd3a49c76
+IDENTICAL  app/config.py                                         baseline=9c7168cd9278046f3336396c76cfe0e0  local=9c7168cd9278046f3336396c76cfe0e0
+IDENTICAL  app/covercheck.py                                     baseline=fac7c02e219465c6f76f6cef1edfa745  local=fac7c02e219465c6f76f6cef1edfa745
+IDENTICAL  app/db.py                                             baseline=9f45a5bcd64ffe69075fbfcc37c411e2  local=9f45a5bcd64ffe69075fbfcc37c411e2
+IDENTICAL  app/feed.py                                           baseline=885cfcc22f3dd1c071e2457fc7554018  local=885cfcc22f3dd1c071e2457fc7554018
+IDENTICAL  app/headcheck.py                                      baseline=9934472ffdbb5b1c2d30cde4e1ac4e03  local=9934472ffdbb5b1c2d30cde4e1ac4e03
+IDENTICAL  app/main.py                                           baseline=0408ac5b5e7b8f899d02c5a38b4d2fb1  local=0408ac5b5e7b8f899d02c5a38b4d2fb1
+IDENTICAL  app/models.py                                         baseline=b2fa06b52987bb31a243b01a4376b3d7  local=b2fa06b52987bb31a243b01a4376b3d7
+IDENTICAL  app/seed.py                                           baseline=6ff2e44e603a8596621ee552a311a994  local=6ff2e44e603a8596621ee552a311a994
+IDENTICAL  app/service.py                                        baseline=8092e2637abbf7fc4c11567a2a2fae93  local=8092e2637abbf7fc4c11567a2a2fae93
+IDENTICAL  app/stub_admin.py                                     baseline=3e879697658d1e6f303a1383c2724d9e  local=3e879697658d1e6f303a1383c2724d9e
+IDENTICAL  docker-compose.yml                                    baseline=9b8a2165c72cfd5baa194251526a9738  local=9b8a2165c72cfd5baa194251526a9738
+IDENTICAL  fixtures/head_responses.json                          baseline=8e9d498ffcc4aab8dc7dc88435a02d7d  local=8e9d498ffcc4aab8dc7dc88435a02d7d
+IDENTICAL  fixtures/media/audio/founder-talk-001.mp3             baseline=d19215b1d714757e1fdb0060c52fd4c8  local=d19215b1d714757e1fdb0060c52fd4c8
+IDENTICAL  fixtures/media/audio/founder-talk-002.mp3             baseline=fe48df1646342276a997a33a4f0c5160  local=fe48df1646342276a997a33a4f0c5160
+IDENTICAL  fixtures/media/audio/founder-talk-003.mp3             baseline=ed670496d9e22fb7ed749fc2803e4657  local=ed670496d9e22fb7ed749fc2803e4657
+IDENTICAL  fixtures/media/audio/founder-talk-004.mp3             baseline=fc4b853bdd62e165078625d34585c3ac  local=fc4b853bdd62e165078625d34585c3ac
+IDENTICAL  fixtures/media/audio/member-story-001.mp3             baseline=4bfa1d91d4a09cdc41c448207e42b751  local=4bfa1d91d4a09cdc41c448207e42b751
+IDENTICAL  fixtures/media/cover-all.png                          baseline=faf2cfcb2af293f3cf493ed2f7e34a72  local=faf2cfcb2af293f3cf493ed2f7e34a72
+IDENTICAL  fixtures/media/cover-founder-talk.png                 baseline=b84806c611fd39c687376ded3c1d77bb  local=b84806c611fd39c687376ded3c1d77bb
+IDENTICAL  fixtures/media/cover-member-story.png                 baseline=00733952046e14bd374d8d216f65adbd  local=00733952046e14bd374d8d216f65adbd
+IDENTICAL  fixtures/podcast.json                                 baseline=ee15a0e9d1b3d76e3522e709936d887d  local=ee15a0e9d1b3d76e3522e709936d887d
+IDENTICAL  pyproject.toml                                        baseline=82a18199d23a1855184c7b0a24afbf4c  local=82a18199d23a1855184c7b0a24afbf4c
+CRLF_ONLY  reports/0007_podcast_feed.sql                         baseline=12d5554b4573ba9c3de2eeb2851b22b7  local=c5597519093a7e40b85754dae5d45c08
+CRLF_ONLY  reports/check_304.txt                                 baseline=bf379c6cf3f8d5390b4b12dc9fb21bb7  local=58bb8fc8bfaeb18e7fe27b753f72d032
+CRLF_ONLY  reports/check_feed_all.txt                            baseline=1bdcc5c75929def3a2b136387f5c449a  local=02ecf70749fa5c738398df4dd9634b0a
+CRLF_ONLY  reports/feed_validation.md                            baseline=b18edac754f18dcc30aa6a3def84bf15  local=17f6294b4df4570cd3c7db9373c3dc71
+IDENTICAL  reports/junit.xml                                     baseline=d1e54b9701d752ab3c336fe43907fa51  local=d1e54b9701d752ab3c336fe43907fa51
+IDENTICAL  reports/junit_escaping.xml                            baseline=8eba967195664f27d8798a13d260e52d  local=8eba967195664f27d8798a13d260e52d
+CRLF_ONLY  reports/test.log                                      baseline=f279d2b12b8eae1469c024b93d2d5a49  local=5e45d771bf1bf399c227173be2162d6e
+IDENTICAL  scripts/check_304.py                                  baseline=0be93abd0c1b0eb4baebd1e9cf704f04  local=0be93abd0c1b0eb4baebd1e9cf704f04
+IDENTICAL  scripts/check_feed.py                                 baseline=8d05ee82db35411d69a09f5dde6e2f76  local=8d05ee82db35411d69a09f5dde6e2f76
+IDENTICAL  scripts/make_fixture_media.py                         baseline=132ba0cf3d920bce77bcf3dd8cc094f5  local=132ba0cf3d920bce77bcf3dd8cc094f5
+IDENTICAL  scripts/seed_fixtures.py                              baseline=768d548f602cfb046735e310d049d4ff  local=768d548f602cfb046735e310d049d4ff
+IDENTICAL  scripts/validate_feed.py                              baseline=131d7c165a7730355536109beb55fb4b  local=131d7c165a7730355536109beb55fb4b
+IDENTICAL  tests/conftest.py                                     baseline=49c12cc22e617f4089328b6f2fc5f08b  local=49c12cc22e617f4089328b6f2fc5f08b
+IDENTICAL  tests/test_304.py                                     baseline=d2f1caefe3be425d61c47831434913fc  local=d2f1caefe3be425d61c47831434913fc
+IDENTICAL  tests/test_escaping.py                                baseline=6c5e44388f372895d21914d932aa4bf4  local=6c5e44388f372895d21914d932aa4bf4
+IDENTICAL  tests/test_feed_channel.py                            baseline=e25a2fb3856c1967b8625375801ae3a8  local=e25a2fb3856c1967b8625375801ae3a8
+IDENTICAL  tests/test_guid_stable.py                             baseline=e7a3781b93abb0ef2ae020caa8452b7e  local=e7a3781b93abb0ef2ae020caa8452b7e
+IDENTICAL  tests/test_unpublish.py                               baseline=55d9d7ad44bb70421e7322b07a61bdff  local=55d9d7ad44bb70421e7322b07a61bdff
+IDENTICAL  tests/test_validate_feed.py                           baseline=d037ffcf6d1d6158853b810a9f9fc5ff  local=d037ffcf6d1d6158853b810a9f9fc5ff
+
+summary: compared=50 identical=45 crlf_only=5 different=0 missing=0
+code files (app/, scripts/, tests/, alembic/, fixtures/, pyproject.toml, Makefile, alembic.ini, docker-compose.yml, .gitignore, README.md): all IDENTICAL - no code was changed in this rework
+
+## 2. evidence-server/ (previous round) vs baseline commit
+IDENTICAL  evidence-server/ev2722_validate.log                   baseline=e6e64b9c9ed773848da0654a71e754d2  local=e6e64b9c9ed773848da0654a71e754d2
+IDENTICAL  evidence-server/feed_all.xml                          baseline=44657f35d4eaedb0dcf71a96e1354381  local=44657f35d4eaedb0dcf71a96e1354381
+IDENTICAL  evidence-server/feed_col.xml                          baseline=091b981b6a4b177b69fdbc6364b98311  local=091b981b6a4b177b69fdbc6364b98311
+IDENTICAL  evidence-server/pg2722_alembic.log                    baseline=778c8b431e0f46f0e5fecb08170c9c6c  local=778c8b431e0f46f0e5fecb08170c9c6c
+CRLF_ONLY  evidence-server/pg2722_curl.log                       baseline=64702d98bd8ac95008df06fe4aa2eae4  local=bd957a301f0b498ee1b2d2961373e2dc
+CRLF_ONLY  evidence-server/pg2722_curl_headers_all.txt           baseline=e591197c70af99d3dc4a439df36275c1  local=eec1f1d46fed724589cb48394874964b
+CRLF_ONLY  evidence-server/pg2722_curl_headers_founder-talk.txt  baseline=1033468fae4b4c7a8b167d8d17291fba  local=8497747168eb9f270f856a59ee63a0be
+IDENTICAL  evidence-server/pg2722_feed_all.xml                   baseline=44657f35d4eaedb0dcf71a96e1354381  local=44657f35d4eaedb0dcf71a96e1354381
+IDENTICAL  evidence-server/pg2722_feed_founder-talk.xml          baseline=091b981b6a4b177b69fdbc6364b98311  local=091b981b6a4b177b69fdbc6364b98311
+IDENTICAL  evidence-server/pg2722_feed_validation.md             baseline=c88a334a1a851f0dbd03390271ca01cb  local=c88a334a1a851f0dbd03390271ca01cb
+CRLF_ONLY  evidence-server/pg2722_pg_redis_proof.log             baseline=63d7c8b6126fe62ee406da28deb22b2a  local=6038bc2594a3d9be2012dc5abf5244cb
+IDENTICAL  evidence-server/pg2722_seed.log                       baseline=44549a4b11c61a85957c0a2b634dbaca  local=44549a4b11c61a85957c0a2b634dbaca
+IDENTICAL  evidence-server/pg2722_shutdown.log                   baseline=dc85bf8c90691c818cdc0600f95382fd  local=dc85bf8c90691c818cdc0600f95382fd
+IDENTICAL  evidence-server/pg2722_uvicorn.log                    baseline=ccc4757eac085a88384ff2c9343cb90f  local=ccc4757eac085a88384ff2c9343cb90f
+IDENTICAL  evidence-server/pg2722_validate.log                   baseline=41570e1a26c13f3c9aec92485ecf2260  local=41570e1a26c13f3c9aec92485ecf2260
+IDENTICAL  evidence-server/pg2722_xmllint.log                    baseline=7e03a68d64931645105a5887249ec909  local=7e03a68d64931645105a5887249ec909
+IDENTICAL  evidence-server/pg_2722.log                           baseline=af4bcd0860ac5fa6f4a4a10c21d07767  local=af4bcd0860ac5fa6f4a4a10c21d07767
+summary: compared=17 identical=13 crlf_only=4 different=0
+
+## 3. files present locally under repo/ but not tracked by the baseline commit
+(gitignored build artifacts: .local/, __pycache__/, *.pyc, .pytest_cache/ - not part of the delivery, not compared)
+.local/podcast.db
+.pytest_cache/.gitignore
+.pytest_cache/CACHEDIR.TAG
+.pytest_cache/README.md
+.pytest_cache/v/cache/lastfailed
+.pytest_cache/v/cache/nodeids
+alembic/__pycache__/env.cpython-314.pyc
+alembic/versions/__pycache__/0007_podcast_feed.cpython-314.pyc
+app/__pycache__/__init__.cpython-314.pyc
+app/__pycache__/cache.cpython-314.pyc
+app/__pycache__/config.cpython-314.pyc
+app/__pycache__/covercheck.cpython-314.pyc
+app/__pycache__/db.cpython-314.pyc
+app/__pycache__/feed.cpython-314.pyc
+app/__pycache__/headcheck.cpython-314.pyc
+app/__pycache__/main.cpython-314.pyc
+app/__pycache__/models.cpython-314.pyc
+app/__pycache__/seed.cpython-314.pyc
+app/__pycache__/service.cpython-314.pyc
+app/__pycache__/stub_admin.cpython-314.pyc
+scripts/__pycache__/check_304.cpython-314.pyc
+scripts/__pycache__/check_feed.cpython-314.pyc
+scripts/__pycache__/make_fixture_media.cpython-314.pyc
+scripts/__pycache__/seed_fixtures.cpython-314.pyc
+scripts/__pycache__/validate_feed.cpython-314.pyc
+tests/__pycache__/conftest.cpython-314.pyc
+tests/__pycache__/conftest.cpython-314-pytest-9.1.1.pyc
+tests/__pycache__/test_304.cpython-314.pyc
+tests/__pycache__/test_304.cpython-314-pytest-9.1.1.pyc
+tests/__pycache__/test_escaping.cpython-314.pyc
+tests/__pycache__/test_escaping.cpython-314-pytest-9.1.1.pyc
+tests/__pycache__/test_feed_channel.cpython-314.pyc
+tests/__pycache__/test_feed_channel.cpython-314-pytest-9.1.1.pyc
+tests/__pycache__/test_guid_stable.cpython-314.pyc
+tests/__pycache__/test_guid_stable.cpython-314-pytest-9.1.1.pyc
+tests/__pycache__/test_unpublish.cpython-314.pyc
+tests/__pycache__/test_unpublish.cpython-314-pytest-9.1.1.pyc
+tests/__pycache__/test_validate_feed.cpython-314.pyc
+tests/__pycache__/test_validate_feed.cpython-314-pytest-9.1.1.pyc
+
+## 4. copy actually used for the remote run
+uploaded to /root/clawhunt-delivery/2722-rework/repo (50 tracked files, artifacts excluded)
+md5sum -c against md5-upload-manifest.txt on the server: 50 files OK, exit 0 (see md5-upload-check.txt)
+
+## 5. delivery text
+baseline SOLUTION.md md5 = 63f8a1869abf51e33be00152c6e75505
+local 10-solution.md md5  = 63f8a1869abf51e33be00152c6e75505 (equal=True)
+10-solution.md is edited by this rework; repo/ is not.

@@ -1,0 +1,55 @@
+
+=== pg2722_rework_304.log @ 2026-12-19T20:29:20+08:00 ===
+### B. If-None-Match with unchanged content -> 304 / empty body / same ETag ###
+date: 2026-12-19T20:29:20+08:00
+--- GET /podcast/feed/all.xml with If-None-Match: "4f9b36e8bf92dbd07b5df3095e801e9b4662bd2225bc4e620c9ce80bc605b7c3" ---
+cmd: curl -sS -D /root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_curl_headers_all_inm.txt -o /root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_body_all_inm.txt -H 'If-None-Match: "4f9b36e8bf92dbd07b5df3095e801e9b4662bd2225bc4e620c9ce80bc605b7c3"' http://127.0.0.1:8113/podcast/feed/all.xml
+http_code=304 size_download=0 content_type=
+curl_exit=0
+status_line=HTTP/1.1 304 Not Modified
+etag="4f9b36e8bf92dbd07b5df3095e801e9b4662bd2225bc4e620c9ce80bc605b7c3"
+last-modified=Sat, 19 Dec 2026 12:29:20 GMT
+body_file=absent body_bytes=0
+etag_unchanged=yes
+--- raw response headers (/root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_curl_headers_all_inm.txt) ---
+HTTP/1.1 304 Not Modified
+date: Sat, 19 Dec 2026 12:29:20 GMT
+server: uvicorn
+etag: "4f9b36e8bf92dbd07b5df3095e801e9b4662bd2225bc4e620c9ce80bc605b7c3"
+last-modified: Sat, 19 Dec 2026 12:29:20 GMT
+cache-control: public, max-age=60
+
+--- GET /podcast/feed/founder-talk.xml with If-None-Match: "e880bfd494d7555bcd45f34d4664399814082b5e4be8bacc2afc970082b476ae" ---
+cmd: curl -sS -D /root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_curl_headers_founder-talk_inm.txt -o /root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_body_founder-talk_inm.txt -H 'If-None-Match: "e880bfd494d7555bcd45f34d4664399814082b5e4be8bacc2afc970082b476ae"' http://127.0.0.1:8113/podcast/feed/founder-talk.xml
+http_code=304 size_download=0 content_type=
+curl_exit=0
+status_line=HTTP/1.1 304 Not Modified
+etag="e880bfd494d7555bcd45f34d4664399814082b5e4be8bacc2afc970082b476ae"
+last-modified=Sat, 19 Dec 2026 12:29:20 GMT
+body_file=absent body_bytes=0
+etag_unchanged=yes
+--- raw response headers (/root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_curl_headers_founder-talk_inm.txt) ---
+HTTP/1.1 304 Not Modified
+date: Sat, 19 Dec 2026 12:29:20 GMT
+server: uvicorn
+etag: "e880bfd494d7555bcd45f34d4664399814082b5e4be8bacc2afc970082b476ae"
+last-modified: Sat, 19 Dec 2026 12:29:20 GMT
+cache-control: public, max-age=60
+
+--- extra: pre-unpublish ETag must now return 200 with the new content ---
+cmd: curl -sS -D /root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_curl_headers_all_oldetag.txt -o /root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_feed_all_oldetag.xml -H 'If-None-Match: "09c0d8222920624647441645cf2faf85674f8e1f7684f6d04a7f47fc51a622cf"' http://127.0.0.1:8113/podcast/feed/all.xml
+http_code=200 size_download=3094
+curl_exit=0
+status_line=HTTP/1.1 200 OK
+etag="4f9b36e8bf92dbd07b5df3095e801e9b4662bd2225bc4e620c9ce80bc605b7c3"
+items=2
+--- raw response headers (/root/clawhunt-delivery/2722-rework/evidence-server/pg2722_rework_curl_headers_all_oldetag.txt) ---
+HTTP/1.1 200 OK
+date: Sat, 19 Dec 2026 12:29:20 GMT
+server: uvicorn
+etag: "4f9b36e8bf92dbd07b5df3095e801e9b4662bd2225bc4e620c9ce80bc605b7c3"
+last-modified: Sat, 19 Dec 2026 12:29:20 GMT
+cache-control: public, max-age=60
+content-length: 3094
+content-type: application/rss+xml; charset=utf-8
+

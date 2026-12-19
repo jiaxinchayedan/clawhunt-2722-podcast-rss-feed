@@ -1,0 +1,82 @@
+--- keys podcast:feed:* ---
+cmd: redis-cli -p 6379 -n 3 keys podcast:feed:*
+podcast:feed:founder-talk.xml
+podcast:feed:all.xml
+exit=0
+--- exists podcast:feed:all.xml ---
+cmd: redis-cli -p 6379 -n 3 exists podcast:feed:all.xml
+1
+exit=0
+--- exists podcast:feed:founder-talk.xml ---
+cmd: redis-cli -p 6379 -n 3 exists podcast:feed:founder-talk.xml
+1
+exit=0
+--- ttl podcast:feed:all.xml ---
+cmd: redis-cli -p 6379 -n 3 ttl podcast:feed:all.xml
+300
+exit=0
+--- ttl podcast:feed:founder-talk.xml ---
+cmd: redis-cli -p 6379 -n 3 ttl podcast:feed:founder-talk.xml
+300
+exit=0
+--- dbsize ---
+cmd: redis-cli -p 6379 -n 3 dbsize
+2
+exit=0
+--- cached payload podcast:feed:all.xml (before) ---
+cached_etag="09c0d8222920624647441645cf2faf85674f8e1f7684f6d04a7f47fc51a622cf"
+cached_last_modified=2026-11-25T01:00:00+00:00
+cached_xml_bytes=4100
+--- cached payload podcast:feed:founder-talk.xml (before) ---
+cached_etag="fe70c3f0d6b0ad28b66f9f72f0426a75fe3ed3efc5b4bdf273feea5dcf5329c5"
+cached_last_modified=2026-11-22T01:00:00+00:00
+cached_xml_bytes=3146
+--- keys podcast:feed:* ---
+cmd: redis-cli -p 6379 -n 3 keys podcast:feed:*
+
+exit=0
+--- exists podcast:feed:all.xml ---
+cmd: redis-cli -p 6379 -n 3 exists podcast:feed:all.xml
+0
+exit=0
+--- exists podcast:feed:founder-talk.xml ---
+cmd: redis-cli -p 6379 -n 3 exists podcast:feed:founder-talk.xml
+0
+exit=0
+--- dbsize ---
+cmd: redis-cli -p 6379 -n 3 dbsize
+0
+exit=0
+--- keys podcast:feed:* ---
+cmd: redis-cli -p 6379 -n 3 keys podcast:feed:*
+podcast:feed:founder-talk.xml
+podcast:feed:all.xml
+exit=0
+--- exists podcast:feed:all.xml ---
+cmd: redis-cli -p 6379 -n 3 exists podcast:feed:all.xml
+1
+exit=0
+--- exists podcast:feed:founder-talk.xml ---
+cmd: redis-cli -p 6379 -n 3 exists podcast:feed:founder-talk.xml
+1
+exit=0
+--- ttl podcast:feed:all.xml ---
+cmd: redis-cli -p 6379 -n 3 ttl podcast:feed:all.xml
+300
+exit=0
+--- ttl podcast:feed:founder-talk.xml ---
+cmd: redis-cli -p 6379 -n 3 ttl podcast:feed:founder-talk.xml
+300
+exit=0
+--- dbsize ---
+cmd: redis-cli -p 6379 -n 3 dbsize
+2
+exit=0
+--- cached payload podcast:feed:all.xml (after) ---
+cached_etag="4f9b36e8bf92dbd07b5df3095e801e9b4662bd2225bc4e620c9ce80bc605b7c3"
+cached_last_modified=2026-12-19T12:29:20.136781+00:00
+cached_xml_bytes=3094
+--- cached payload podcast:feed:founder-talk.xml (after) ---
+cached_etag="e880bfd494d7555bcd45f34d4664399814082b5e4be8bacc2afc970082b476ae"
+cached_last_modified=2026-12-19T12:29:20.136781+00:00
+cached_xml_bytes=2140

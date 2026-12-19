@@ -1,0 +1,18 @@
+
+=== pg2722_rework_seed.log @ 2026-12-19T20:29:18+08:00 ===
+### seed_fixtures.py --reset (truncate + FLUSHDB on redis db3) ###
+date: 2026-12-19T20:29:18+08:00
+cmd: /root/clawhunt-delivery/venv/bin/python scripts/seed_fixtures.py --reset
+seeded channels=3 episodes=5 reset=yes
+seed_exit=0
+ channels 
+----------
+        3
+(1 row)
+
+ episodes 
+----------
+        5
+(1 row)
+
+redis_db3_dbsize_after_seed=0

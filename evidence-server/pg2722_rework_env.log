@@ -1,0 +1,33 @@
+
+=== pg2722_rework_env.log @ 2026-12-19T20:29:16+08:00 ===
+### 2722 rework: environment proof (PostgreSQL 16 + Redis db3) ###
+date: 2026-12-19T20:29:16+08:00
+host: newapi
+repo: /root/clawhunt-delivery/2722-rework/repo
+uploaded repo md5 check: 50 files OK (md5-check.txt)
+python: Python 3.12.3
+DATABASE_URL=postgresql+psycopg://***@127.0.0.1:55432/clawhunt_2722
+CACHE_URL=redis://127.0.0.1:56379/3
+FEED_CACHE_TTL=300 FEED_HEAD_MODE=stub ENABLE_ADMIN_STUB=1
+settings.database_url= postgresql+psycopg://***@127.0.0.1:55432/clawhunt_2722
+settings.cache_url= redis://127.0.0.1:56379/3
+settings.cache_ttl_seconds= 300
+settings.enable_admin_stub= True
+cache_backend= RedisCache
+settings_exit=0
+                                                       version                                                        
+----------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+pg_version_exit=0
+ TimeZone 
+----------
+ Etc/UTC
+(1 row)
+
+# Server
+redis_version:7.4.10
+redis_git_sha1:00000000
+redis_git_dirty:0
+redis_db3_dbsize=2
