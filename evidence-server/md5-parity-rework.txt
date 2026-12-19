@@ -129,6 +129,6 @@ uploaded to /root/clawhunt-delivery/2722-rework/repo (50 tracked files, artifact
 md5sum -c against md5-upload-manifest.txt on the server: 50 files OK, exit 0 (see md5-upload-check.txt)
 
 ## 5. delivery text
-baseline SOLUTION.md md5 = 63f8a1869abf51e33be00152c6e75505
-local 10-solution.md md5  = 63f8a1869abf51e33be00152c6e75505 (equal=True)
-10-solution.md is edited by this rework; repo/ is not.
+baseline SOLUTION.md md5 = 63f8a1869abf51e33be00152c6e75505  (previous delivery text at GitHub 7de8da7)
+pushed  SOLUTION.md md5 = 02bc1a31eeef7d6228875037c9e7069e  (this rework, +7 lines; byte-identical to local 10-solution.md, 14798 bytes)
+repo/ is not edited by this rework; only SOLUTION.md and evidence-server/ changed.
